@@ -1,6 +1,6 @@
 # Awesome-Mathematical-Animation-Edtech
 
-# Top Mathematical Animation & EdTech Ecosystem
+## Top Mathematical Animation & EdTech Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Visual Math Learning, Interactive Simulations & Programmatic Animation*  
