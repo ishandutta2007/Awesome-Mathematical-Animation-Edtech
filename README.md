@@ -4,11 +4,13 @@
 
 # 📐 Awesome Mathematical Animation & EdTech 🚀
 
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Mathematical-Animation-Edtech?style=social)](https://github.com/ishandutta2007/Awesome-Mathematical-Animation-Edtech/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/ishandutta2007/Awesome-Mathematical-Animation-Edtech/pulls)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/ishandutta2007/Awesome-Mathematical-Animation-Edtech/graphs/commit-activity)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 **A carefully curated index of industry-leading SaaS platforms, mathematical animation engines, programmatic geometry frameworks, and interactive STEM education software.**
 
@@ -16,7 +18,7 @@
 
 ---
 
-[🌐 Sector Overview](#-sector-overview--market-dynamics) • [💼 SaaS Products](#-saas--hosted-platforms) • [🔓 Open-Source Projects](#-open-source-github-projects) • [🤝 How to Contribute](#-how-to-contribute) • [📜 Disclaimer](#-disclaimer)
+[🌐 Sector Overview](#-sector-overview--market-dynamics) • [💼 SaaS Products](#-saas--hosted-platforms) • [🔓 Open-Source Projects](#-open-source-github-projects) • [🤝 How to Contribute](#-how-to-contribute) • [💖 Support & Sponsoring](#-support) • [📈 Star History](#-star-history) • [📜 Disclaimer](#-disclaimer)
 
 ---
 
@@ -107,6 +109,26 @@ Contributions are warmly encouraged! Help keep this repository the premier direc
 2. 🌿 **Create a new branch** (`git checkout -b feature/add-new-tool`).
 3. 📝 **Add or update entries** following the established table formats (ensure accurate pricing, exact free tier limits, company sizes, or star counts).
 4. 🚀 **Submit a pull request** with a concise description of the added resource.
+
+---
+
+## 💖 Support
+
+A huge thank you to all the educators, students, researchers, developers, and open-source contributors dedicated to making visual mathematics universally accessible!
+
+If you find this curated collection helpful:
+- ⭐ **Star this repository** to show appreciation and help other learners discover it.
+- 🍴 **Fork and share** it with your classmates, fellow teachers, or developer peers.
+- ☕ **Buy a coffee or sponsor the project**: Support ongoing maintenance and curated updates directly via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007).
+
+[![Sponsor ishandutta2007](https://img.shields.io/badge/Sponsor-%E2%99%A5-pink?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Mathematical-Animation-Edtech&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Mathematical-Animation-Edtech&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mathematical-Animation-Edtech&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mathematical-Animation-Edtech&type=date&legend=top-left)
 
 ---
 
