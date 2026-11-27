@@ -6,7 +6,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Mathematical-Animation-Edtech?style=social)](https://github.com/ishandutta2007/Awesome-Mathematical-Animation-Edtech/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Mathematical-Animation-Edtech?style=social)](https://github.com/ishandutta2007/Awesome-Mathematical-Animation-Edtech/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/ishandutta2007/Awesome-Mathematical-Animation-Edtech/pulls)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/ishandutta2007/Awesome-Mathematical-Animation-Edtech/graphs/commit-activity)
@@ -56,9 +56,9 @@ A comprehensive breakdown of commercial and institutional mathematical EdTech Sa
 
 Explore the top open-source animation engines, visual mathematical libraries, and programmatic geometry toolkits. 
 
-*Repositories are sorted by **GitHub Star Count (descending)***.
+*Repositories are sorted by **GitHub Stars_Count (descending)***.
 
-| 📦 Repository | ⭐ Stars | 🛠️ Category | 💡 Key Capabilities & Educational Focus |
+| 📦 Repository | ⭐ GitHub_Stars | 🛠️ Category | 💡 Key Capabilities & Educational Focus |
 | :--- | :--- | :--- | :--- |
 | **[3b1b/manim](https://github.com/3b1b/manim)** | [![Stars](https://img.shields.io/github/stars/3b1b/manim?style=social&color=white)](https://github.com/3b1b/manim/stargazers) | 🎬 Animation Engine | The original programmatic Python animation engine built by Grant Sanderson for the 3Blue1Brown YouTube channel. Powers iconic cinematic explanations of calculus, linear algebra, and topology. |
 | **[ManimCommunity/manim](https://github.com/ManimCommunity/manim)** | [![Stars](https://img.shields.io/github/stars/ManimCommunity/manim?style=social&color=white)](https://github.com/ManimCommunity/manim/stargazers) | 🎬 Animation Framework | The de facto community-maintained Python framework for programmatic mathematical animations. Features enhanced cross-platform support, comprehensive documentation, and active developer plugins. |
@@ -107,7 +107,7 @@ Contributions are warmly encouraged! Help keep this repository the premier direc
 
 1. 🍴 **Fork the repository** on GitHub.
 2. 🌿 **Create a new branch** (`git checkout -b feature/add-new-tool`).
-3. 📝 **Add or update entries** following the established table formats (ensure accurate pricing, exact free tier limits, company sizes, or star counts).
+3. 📝 **Add or update entries** following the established table formats (ensure accurate pricing, exact free tier limits, company sizes, or Stars_Counts).
 4. 🚀 **Submit a pull request** with a concise description of the added resource.
 
 ---
