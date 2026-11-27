@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360" style="background:#090d16; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; border-radius: 12px; overflow: hidden;">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e1a"/>
+      <stop offset="50%" stop-color="#10172a"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+
+    <!-- Vibrant Gradient Accents -->
+    <linearGradient id="primary-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <linearGradient id="accent-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Grid Pattern -->
+    <pattern id="math-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255, 255, 255, 0.04)" stroke-width="1"/>
+      <circle cx="40" cy="40" r="1.5" fill="rgba(56, 189, 248, 0.15)"/>
+    </pattern>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <style>
+    /* Dynamic Wave Animations */
+    @keyframes waveMove1 {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(-80px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes waveMove2 {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(100px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.3; transform: scale(1); }
+      50% { opacity: 0.65; transform: scale(1.08); }
+    }
+    @keyframes floatParticle {
+      0% { transform: translateY(0px) rotate(0deg); opacity: 0.2; }
+      50% { transform: translateY(-18px) rotate(180deg); opacity: 0.7; }
+      100% { transform: translateY(0px) rotate(360deg); opacity: 0.2; }
+    }
+    @keyframes orbitPulse {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 400; }
+    }
+
+    .wave-bg-1 {
+      animation: waveMove1 12s ease-in-out infinite;
+    }
+    .wave-bg-2 {
+      animation: waveMove2 16s ease-in-out infinite;
+    }
+    .glow-orb {
+      transform-origin: center;
+      animation: pulseGlow 8s ease-in-out infinite;
+    }
+    .particle {
+      animation: floatParticle 7s ease-in-out infinite;
+    }
+    .orbit-line {
+      stroke-dasharray: 8 12;
+      animation: orbitPulse 25s linear infinite;
+    }
+  </style>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="360" fill="url(#bg-grad)"/>
+  <rect width="1200" height="360" fill="url(#math-grid)"/>
+
+  <!-- Animated Ambient Nebula Orbs (Background) -->
+  <circle cx="220" cy="180" r="160" fill="#38bdf8" filter="url(#glow)" opacity="0.12" class="glow-orb" />
+  <circle cx="980" cy="140" r="190" fill="#a855f7" filter="url(#glow)" opacity="0.1" class="glow-orb" style="animation-delay: -3s;" />
+  <circle cx="600" cy="300" r="130" fill="#6366f1" filter="url(#glow)" opacity="0.08" class="glow-orb" style="animation-delay: -5s;" />
+
+  <!-- Animated Mathematical Curves (Sinusoidal waves & coordinate geometries) -->
+  <g opacity="0.35">
+    <path class="wave-bg-1" d="M -100 280 C 100 210, 250 330, 450 270 C 650 210, 800 320, 1000 260 C 1150 220, 1250 300, 1350 270" fill="none" stroke="url(#primary-grad)" stroke-width="2.5"/>
+    <path class="wave-bg-2" d="M -150 310 C 80 340, 280 230, 480 310 C 680 370, 880 240, 1080 300 C 1200 330, 1300 280, 1400 320" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.5"/>
+    <circle cx="980" cy="180" r="95" fill="none" stroke="#818cf8" stroke-width="1.2" class="orbit-line" opacity="0.4"/>
+    <circle cx="980" cy="180" r="140" fill="none" stroke="#c084fc" stroke-width="1" stroke-dasharray="4 8" opacity="0.25"/>
+  </g>
+
+  <!-- Geometric & Mathematical Symbols (Subtle background floating elements) -->
+  <g fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5">
+    <!-- Sigma Summation -->
+    <path class="particle" style="animation-duration: 9s;" d="M 120 70 L 155 70 L 138 90 L 155 110 L 120 110" />
+    <!-- Integral Symbol -->
+    <path class="particle" style="animation-duration: 11s; animation-delay: -2s;" d="M 1040 60 C 1055 60, 1055 75, 1045 95 L 1035 125 C 1025 145, 1025 160, 1040 160" />
+    <!-- Pi Symbol -->
+    <path class="particle" style="animation-duration: 8s; animation-delay: -4s;" d="M 880 75 L 915 75 M 890 75 L 890 105 M 908 75 L 908 103 C 908 106 912 107 915 105" />
+    <!-- Delta Triangle -->
+    <polygon class="particle" style="animation-duration: 10s; animation-delay: -1s;" points="1060,270 1085,310 1035,310" stroke="#38bdf8" opacity="0.25" />
+    <!-- Cartesian Axes -->
+    <g opacity="0.2" transform="translate(140, 240)">
+      <line x1="-30" y1="0" x2="30" y2="0" stroke="#fff" stroke-width="1.2"/>
+      <line x1="0" y1="-30" x2="0" y2="30" stroke="#fff" stroke-width="1.2"/>
+      <path d="M -25 20 Q 0 -25 25 20" stroke="#818cf8" fill="none" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- Foreground Content Block: Title, Badges, and Subtitle (Guaranteed high visibility and contrast) -->
+  <g transform="translate(600, 0)" text-anchor="middle">
+    <!-- Category Pill Badge -->
+    <g transform="translate(0, 52)">
+      <rect x="-175" y="0" width="350" height="30" rx="15" fill="rgba(56, 189, 248, 0.12)" stroke="rgba(56, 189, 248, 0.35)" stroke-width="1"/>
+      <circle cx="-150" cy="15" r="4" fill="#38bdf8"/>
+      <text x="5" y="19.5" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.5">MATHEMATICAL ANIMATION &amp; EDTECH</text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="0" y="140" fill="url(#primary-grad)" font-size="44" font-weight="900" letter-spacing="-0.5" filter="drop-shadow(0 4px 16px rgba(0,0,0,0.8))">
+      Awesome Math Animation
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="180" fill="#f1f5f9" font-size="20" font-weight="600" letter-spacing="0.2" opacity="0.95" filter="drop-shadow(0 2px 8px rgba(0,0,0,0.8))">
+      Interactive Visualizations, EdTech SaaS &amp; Programmatic Geometry
+    </text>
+
+    <!-- Explanatory Tagline -->
+    <text x="0" y="215" fill="#94a3b8" font-size="14.5" font-weight="400" letter-spacing="0.1">
+      Curated ecosystem of visual math tools, Manim engines, 3D simulations &amp; AI solvers
+    </text>
+
+    <!-- Highlighted Feature Badges / Metadata Pills in Foreground -->
+    <g transform="translate(0, 260)">
+      <!-- Badge 1: Manim & 3D Visuals -->
+      <g transform="translate(-250, 0)">
+        <rect x="-85" y="0" width="170" height="32" rx="16" fill="rgba(16, 24, 39, 0.85)" stroke="rgba(99, 102, 241, 0.4)" stroke-width="1.2"/>
+        <text x="0" y="20.5" fill="#c7d2fe" font-size="12.5" font-weight="600">📐 Manim Community</text>
+      </g>
+      <!-- Badge 2: Interactive Graphing -->
+      <g transform="translate(-80, 0)">
+        <rect x="-75" y="0" width="150" height="32" rx="16" fill="rgba(16, 24, 39, 0.85)" stroke="rgba(56, 189, 248, 0.4)" stroke-width="1.2"/>
+        <text x="0" y="20.5" fill="#bae6fd" font-size="12.5" font-weight="600">📈 Interactive Desmos</text>
+      </g>
+      <!-- Badge 3: PhET Simulations -->
+      <g transform="translate(80, 0)">
+        <rect x="-75" y="0" width="150" height="32" rx="16" fill="rgba(16, 24, 39, 0.85)" stroke="rgba(168, 85, 247, 0.4)" stroke-width="1.2"/>
+        <text x="0" y="20.5" fill="#e9d5ff" font-size="12.5" font-weight="600">🔬 PhET Simulations</text>
+      </g>
+      <!-- Badge 4: Symbolic & CAS Engines -->
+      <g transform="translate(250, 0)">
+        <rect x="-85" y="0" width="170" height="32" rx="16" fill="rgba(16, 24, 39, 0.85)" stroke="rgba(244, 63, 94, 0.4)" stroke-width="1.2"/>
+        <text x="0" y="20.5" fill="#fecdd3" font-size="12.5" font-weight="600">⚡ SymPy &amp; Wolfram</text>
+      </g>
+    </g>
+
+    <!-- Bottom Status Text -->
+    <text x="0" y="328" fill="#64748b" font-size="11.5" font-weight="500" letter-spacing="0.5">
+      ⭐ OPEN-SOURCE &amp; SAAS DIRECTORY • CONTINUOUSLY CURATED • UPDATED 2026
+    </text>
+  </g>
+</svg>
