@@ -56,7 +56,7 @@ A comprehensive breakdown of commercial and institutional mathematical EdTech Sa
 
 Explore the top open-source animation engines, visual mathematical libraries, and programmatic geometry toolkits. 
 
-*Repositories are sorted by **GitHub Stars_Count (descending)***.
+*Repositories are sorted by **GitHub_Stars_Count (descending)***.
 
 | 📦 Repository | ⭐ GitHub_Stars | 🛠️ Category | 💡 Key Capabilities & Educational Focus |
 | :--- | :--- | :--- | :--- |
